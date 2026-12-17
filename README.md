@@ -13,7 +13,7 @@ The Single Sound Orchestra application is built with Python and Gradio, allowing
 1. Clone the repository (if you haven't already):
 
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/Vidrienna/single-sound-orchestra.git
    ```
 
 2. Navigate to the repository and pull the latest changes:
