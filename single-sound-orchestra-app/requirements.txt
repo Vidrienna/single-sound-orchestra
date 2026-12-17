@@ -1,0 +1,8 @@
+numpy
+scipy
+librosa
+soundfile
+mido
+pytsmod
+psola
+gradio
