@@ -3,6 +3,55 @@
 ## Overview
 A composition created using several different DSP techniques like Karplus-Strong string synthesis, granular synthesis, magnitude spectrum manipulation, Paulstretch, comb filtering, flat magnitude reconstruction, and more. These techniques will all be applied in different combinations with different parameters on the same singular soundclip; a bar from Suzanne Vega's *Tom's Diner.* The end result will be an orchestral piece of music all made from one sound.
 
+## Running the Application
+
+The Single Sound Orchestra application is built with Python and Gradio, allowing users to generate an orchestral composition from a source audio clip and a MIDI file.
+- The `more_inputs` folder within `single-sound-orchestra-app` contains additional WAV and MIDI files that you can use to experiment with the application without having to find and download your own files online.
+
+### Installation and Setup
+
+1. Clone the repository (if you haven't already):
+
+   ```bash
+   git clone <repository-url>
+   ```
+
+2. Navigate to the repository and pull the latest changes:
+
+   ```bash
+   cd single-sound-orchestra
+   git pull
+   ```
+
+3. Navigate to the application folder:
+
+   ```bash
+   cd single-sound-orchestra-app
+   ```
+
+4. Install the required Python dependencies:
+
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+5. Launch the application:
+
+   ```bash
+   python app.py
+   ```
+
+6. Open the local URL displayed in the terminal (typically `http://127.0.0.1:7860`) in your web browser.
+
+### Using the Application
+
+- Upload a source audio file and a MIDI composition, or select the provided default files.
+- Click **Generate Orchestra** to generate your composition.
+- Listen to or download the resulting audio.
+- Explore the synthesized instruments using the interactive virtual piano keyboard.
+
+Please allow some time for the application to initialize and generate compositions, as several audio processing and synthesis techniques are performed.
+
 ## Deliverables
 1. (Expected): A song composed entirely of one sound file (Tom's Diner) arranged and edited and operated on in many different ways to create many different musical layers (like an orchestra!)
 2. (Advanced): A tool that detects your midi keyboard controller (or computer keyboard input) and allows you to play with presets of your choice (i.e. Karplus-Strong + Paulstretched notes).
