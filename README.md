@@ -6,6 +6,7 @@ A composition created using several different DSP techniques like Karplus-Strong
 ## Running the Application
 
 The Single Sound Orchestra application is built with Python and Gradio, allowing users to generate an orchestral composition from a source audio clip and a MIDI file.
+- The `more_inputs` folder within `single-sound-orchestra-app` contains additional WAV and MIDI files that you can use to experiment with the application without having to find and download your own files online.
 
 ### Installation and Setup
 
